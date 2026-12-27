@@ -15,11 +15,15 @@ function openSubject(id) {
     <p class="dialog-sub">${s.description}</p>
 
     ${isPremium ? `
-      <div class="dialog-tip">
-        <b>⭐ PREMIUM NOTES</b>
-        <h2>₹99</h2>
-        Machine Learning Complete Notes – All 5 Units
-      </div>
+     <div class="dialog-tip">
+  ${s.price
+    ? `<b>After payment, contact us:</b>
+       <a href="https://wa.me/919949266150?text=Hello%2C%20I%20have%20paid%20Rs.99%20for%20Machine%20Learning%20Complete%20Notes.%20Please%20verify%20my%20payment."
+          target="_blank" rel="noreferrer" class="download">
+          Submit Payment Details on WhatsApp
+       </a>`
+    : "<b>Tip:</b> PDF resources will appear here when they are added to the library."}
+</div>
 
       <div class="dialog-tip" style="text-align:center">
         <h3>Pay ₹99 using PhonePe</h3>
